@@ -1,59 +1,42 @@
-<p align="center">
-  <img src="./src/banner.jpg" alt="" width="100%" />
-</p>
-
-<h1 align="center">Radouane Tamouss</h1>
+<h3 align="center">A Passionate Computer Science Student</h3>
 
 <p align="center">
-  Product engineer · 1337 · Morocco
+  🎓 Currently studying at <strong>1337 Coding School</strong><br>
+  <!--💻 Working on Full Stack Development & System Programming<br> !-->
+  🌱 Learning Software Architecture & Advanced Algorithms<br>
+  👨‍💻 Exploring new technologies
 </p>
+
+### 🛠️ Languages and Tools
 
 <p align="center">
-  I build tools and interfaces for the Mac and mobile — starting with Raycast extensions<br/>
-  people can install, then product UI in TypeScript, React, and Expo.
+  <img src="https://skillicons.dev/icons?i=c,cpp,php,js,mysql,git,wordpress,laravel,html,css,tailwind,lua,figma,photoshop" alt="Skills" />
 </p>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=radouane-tamouss&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="Radouane Tamouss GitHub Trophy" />
+</div>
+
+
+### 🤝 Connect with me
 
 <p align="center">
-  <a href="https://radouane-tamouss.github.io">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/radouane-tamouss">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/itsRadOuane">X</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:atamousse.red@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://profile.intra.42.fr/users/rtamouss">42</a>
+  <a href="https://linkedin.com/in/radouane-tamouss" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tamouss.radouane@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://radouane-tamouss.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://profile.intra.42.fr/users/rtamouss" target="_blank">
+    <img src="https://img.shields.io/badge/42%20Network-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Network" />
+  </a>
 </p>
 
-<br/>
+---
 
-## Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.raycast.com/radouane-tamouss/audio-recorder"><strong>Audio Recorder</strong></a><br/><br/>
-      Local mic and system capture from Raycast.<br/>
-      M4A / WAV, pause and resume, searchable library.<br/><br/>
-      <a href="https://www.raycast.com/radouane-tamouss/audio-recorder">Install</a>
-      ·
-      <a href="https://github.com/raycast/extensions/tree/main/extensions/audio-recorder">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.raycast.com/radouane-tamouss/monkeytype"><strong>Monkeytype</strong></a><br/><br/>
-      Jump into typing tests, stats, and leaderboards<br/>
-      without leaving Raycast.<br/><br/>
-      <a href="https://www.raycast.com/radouane-tamouss/monkeytype">Install</a>
-      ·
-      <a href="https://github.com/raycast/extensions/tree/main/extensions/monkeytype">Code</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## Tools
-
-TypeScript · JavaScript · React · Next.js · Expo · Node · Tailwind · C · C++ · Git · Figma
-
-<sub>Also: PHP, Laravel, MySQL</sub>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=radouane-tamouss&color=blueviolet" alt="Profile views" />
+</p>
